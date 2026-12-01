@@ -7,7 +7,7 @@
 <meta name="description" content="Velas artesanales, cajas de regalo, decoración y artes gráficas hechas a mano en Soacha, Colombia. Pedidos personalizados por WhatsApp.">
 <meta property="og:title" content="Luminaliam Velas">
 <meta property="og:description" content="Velas artesanales, cajas de regalo y detalles hechos a mano. Pedidos por WhatsApp.">
-<meta property="og:image" content="fotos/vela-reno.jpg">
+<meta property="og:image" content="vela-reno.jpg">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -173,7 +173,7 @@
       </div>
     </div>
     <div class="hero-img">
-      <div class="arco"><img src="fotos/vela-reno.jpg" alt="Vela pilar con reno, copos de nieve y campana en relieve"></div>
+      <div class="arco"><img src="vela-reno.jpg" alt="Vela pilar con reno, copos de nieve y campana en relieve"></div>
       <div class="sello"><b>Colección Navidad</b><span>Velas y cajas para regalar</span></div>
     </div>
   </section>
@@ -182,15 +182,15 @@
   <div class="franja">
     <div class="wrap cats">
       <button type="button" class="cat" data-cat="velas">
-        <div class="img"><img src="fotos/vela-vaso.jpg" alt="" loading="lazy"></div>
+        <div class="img"><img src="vela-vaso.jpg" alt="" loading="lazy"></div>
         <h3 class="serif">Velas</h3><p>Aromáticas, decorativas y personalizadas.</p><span class="ver">Ver velas</span>
       </button>
       <button type="button" class="cat" data-cat="cajas">
-        <div class="img"><img src="fotos/cajas.jpg" alt="" loading="lazy"></div>
+        <div class="img"><img src="cajas.jpg" alt="" loading="lazy"></div>
         <h3 class="serif">Cajas</h3><p>Cajas de regalo con diseño propio.</p><span class="ver">Ver cajas</span>
       </button>
       <button type="button" class="cat" data-cat="deco">
-        <div class="img"><img src="fotos/arbol.jpg" alt="" loading="lazy"></div>
+        <div class="img"><img src="arbol.jpg" alt="" loading="lazy"></div>
         <h3 class="serif">Decoración</h3><p>Piezas para tu mesa, repisa o evento.</p><span class="ver">Ver decoración</span>
       </button>
       <button type="button" class="cat" data-cat="artes">
@@ -230,7 +230,7 @@
 
   <!-- Nosotros -->
   <section id="nosotros" class="wrap bloque nosotros">
-    <div class="arco"><img src="fotos/empaque.jpg" alt="Vela personalizada con nombre empacada en caja con papel de seda" loading="lazy"></div>
+    <div class="arco"><img src="empaque.jpg" alt="Vela personalizada con nombre empacada en caja con papel de seda" loading="lazy"></div>
     <div class="txt">
       <span class="eyebrow">Sobre nosotros</span>
       <h2 class="serif">Detalles que se hacen <em>con calma</em></h2>
@@ -267,7 +267,7 @@
     </div>
     <div class="qr">
       <h3>Escanea y escríbenos</h3>
-      <img src="fotos/qr-whatsapp.png" alt="Código QR para abrir el chat de WhatsApp de Luminaliam">
+      <img src="qr-whatsapp.png" alt="Código QR para abrir el chat de WhatsApp de Luminaliam">
       <a class="dato" href="https://wa.me/message/S53C5FYWLDNTL1" target="_blank" rel="noopener">o abre el chat aquí</a>
     </div>
   </div>
@@ -289,14 +289,14 @@ const WHATSAPP = "573105768660";
 // Productos. Para añadir uno, copia un bloque { ... } y cambia los datos.
 // categoria: "velas", "cajas", "deco" o "artes"
 // precio: escribe el precio (ej: "$35.000") o déjalo "" para mostrar "Precio a consultar"
-// foto: ruta de la imagen dentro de la carpeta "fotos" (ej: "fotos/mi-vela.jpg"), o "" si aún no hay foto
+// foto: nombre del archivo de imagen, subido junto a index.html (ej: "mi-vela.jpg"), o "" si aún no hay foto
 const PRODUCTOS = [
-  { categoria: "velas", nombre: "Vela personalizada con nombre", descripcion: "Vela en vaso de vidrio con el nombre que elijas, figura de gatito y rosa en cera. Un regalo único.", precio: "", foto: "fotos/vela-personalizada.jpg" },
-  { categoria: "velas", nombre: "Vela en vaso · Oso polar",      descripcion: "Escena navideña en cera con oso polar, árbol y copos sobre una base dorada.",                    precio: "", foto: "fotos/vela-vaso.jpg" },
-  { categoria: "velas", nombre: "Vela pilar · Reno navideño",    descripcion: "Vela cilíndrica con reno, copos de nieve y campana en relieve.",                                 precio: "", foto: "fotos/vela-reno.jpg" },
-  { categoria: "velas", nombre: "Vela Reno",                     descripcion: "Figura de reno en cera con astas doradas y nariz roja.",                                         precio: "", foto: "fotos/reno.jpg" },
-  { categoria: "deco",  nombre: "Vela árbol espiral",            descripcion: "Árbol de Navidad en espiral con cordón y cascabel dorado, para tu mesa o repisa.",              precio: "", foto: "fotos/arbol.jpg" },
-  { categoria: "cajas", nombre: "Cajas navideñas para regalo",   descripcion: "Cajas con asa y ventana, diseños de muñeco de nieve y reno. Perfectas para velas y detalles.",  precio: "", foto: "fotos/cajas.jpg" },
+  { categoria: "velas", nombre: "Vela personalizada con nombre", descripcion: "Vela en vaso de vidrio con el nombre que elijas, figura de gatito y rosa en cera. Un regalo único.", precio: "", foto: "vela-personalizada.jpg" },
+  { categoria: "velas", nombre: "Vela en vaso · Oso polar",      descripcion: "Escena navideña en cera con oso polar, árbol y copos sobre una base dorada.",                    precio: "", foto: "vela-vaso.jpg" },
+  { categoria: "velas", nombre: "Vela pilar · Reno navideño",    descripcion: "Vela cilíndrica con reno, copos de nieve y campana en relieve.",                                 precio: "", foto: "vela-reno.jpg" },
+  { categoria: "velas", nombre: "Vela Reno",                     descripcion: "Figura de reno en cera con astas doradas y nariz roja.",                                         precio: "", foto: "reno.jpg" },
+  { categoria: "deco",  nombre: "Vela árbol espiral",            descripcion: "Árbol de Navidad en espiral con cordón y cascabel dorado, para tu mesa o repisa.",              precio: "", foto: "arbol.jpg" },
+  { categoria: "cajas", nombre: "Cajas navideñas para regalo",   descripcion: "Cajas con asa y ventana, diseños de muñeco de nieve y reno. Perfectas para velas y detalles.",  precio: "", foto: "cajas.jpg" },
   { categoria: "artes", nombre: "Invitaciones y etiquetas",      descripcion: "Diseño de invitaciones, tarjetas y etiquetas a la medida para tu evento o tu marca.",            precio: "", foto: "" }
 ];
 
